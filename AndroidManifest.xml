@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!-- Offer to open WordPerfect files from file managers, email and Drive -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <action android:name="android.intent.action.EDIT" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" />
+                <data android:mimeType="application/vnd.wordperfect" />
+                <data android:mimeType="application/wordperfect" />
+                <data android:mimeType="application/x-wordperfect" />
+                <data android:mimeType="application/wordperfect5.1" />
+                <data android:mimeType="application/wpd" />
+            </intent-filter>
+
+            <!-- Files labelled as generic data but named *.wpd -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" />
+                <data android:host="*" />
+                <data android:mimeType="application/octet-stream" />
+                <data android:pathPattern=".*\\.wpd" />
+                <data android:pathPattern=".*\\.WPD" />
+                <data android:pathPattern=".*\\..*\\.wpd" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

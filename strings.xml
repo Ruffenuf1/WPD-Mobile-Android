@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WPD Mobile</string>
+    <string name="hint">Start typing, or tap Open to edit a WordPerfect file…</string>
+    <string name="bold">Bold</string>
+    <string name="italic">Italic</string>
+    <string name="underline">Underline</string>
+    <string name="underline_label"><u>U</u></string>
+</resources>

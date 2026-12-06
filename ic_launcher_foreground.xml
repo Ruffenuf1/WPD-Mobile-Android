@@ -1,0 +1,8 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- page with folded corner -->
+    <path android:fillColor="#FFFFFF" android:pathData="M36,28h26l12,12v40a2,2 0 0 1 -2,2H36a2,2 0 0 1 -2,-2V30a2,2 0 0 1 2,-2z" />
+    <path android:fillColor="#C9D6E8" android:pathData="M62,28v10a2,2 0 0 0 2,2h10z" />
+    <!-- text lines -->
+    <path android:fillColor="#2F6FB5" android:pathData="M40,48h28v3H40zM40,55h28v3H40zM40,62h28v3H40zM40,69h18v3H40z" />
+</vector>
